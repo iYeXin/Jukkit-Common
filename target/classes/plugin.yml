@@ -1,0 +1,8 @@
+name: Jukkit-Common
+version: 1.0.0
+main: iyexin.jukkit.common.JukkitCommon
+api-version: '1.20'
+author: iyexin
+description: Common library for Jukkit plugins, providing shared dependencies like Nashorn and Vert.x
+website: https://github.com/iyexin/jukkit
+load: STARTUP
